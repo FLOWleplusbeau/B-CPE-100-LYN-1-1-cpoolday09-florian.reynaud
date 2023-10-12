@@ -42,5 +42,8 @@ int my_char_isnum(char c);
 int my_char_isalpha(char c);
 int my_getnbr_base(char const *str, char const *base);
 int my_putnbr_base(int nbr, char const *base);
+int my_show_word_array(char *const *tab);
+char **my_str_to_word_array(char const *str);
+char *my_strdup(char const *src);
 
 #endif /* !MY_H_ */
