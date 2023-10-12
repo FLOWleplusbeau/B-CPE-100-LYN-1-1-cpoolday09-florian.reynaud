@@ -6,12 +6,20 @@
 */
 #include <stdlib.h>
 
-int my_strlen(char const *str);
+int my_strlen69(char const *str)
+{
+    int i = 0;
+
+    while (str[i] != '\0') {
+        i++;
+    }
+    return (i);
+}
 
 char *my_strdup(char const *src)
 {
     char *dest;
-    int len = my_strlen(src);
+    int len = my_strlen69(src);
     int i = 0;
 
     dest = malloc(len + 1);

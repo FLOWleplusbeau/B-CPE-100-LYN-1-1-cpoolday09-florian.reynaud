@@ -8,15 +8,31 @@
 #include <unistd.h>
 #include <stdio.h>
 
-int my_char_isnum(char c);
-int my_char_isalpha(char c);
+int my_char_isalpha69(char c)
+{
+    if (c >= 'A' && c <= 'Z'){
+        return (1);
+    }
+    if (c >= 'a' && c <= 'z'){
+        return (1);
+    }
+    return (0);
+}
+
+int my_char_isnum69(char c)
+{
+    if (c >= '0' && c <= '9'){
+        return (1);
+    }
+    return (0);
+}
 
 static void count_word_step(char const *str, int i, int *nb, int *in_word)
 {
-    if (! *in_word && (my_char_isalpha(str[i]) || my_char_isnum(str[i]))){
+    if (! *in_word && (my_char_isalpha69(str[i]) || my_char_isnum69(str[i]))){
         *in_word = 1;
         *nb += 1;
-    } else if (! my_char_isalpha(str[i]) && ! my_char_isnum(str[i])){
+    } else if (! my_char_isalpha69(str[i]) && ! my_char_isnum69(str[i])){
         *in_word = 0;
     }
     return;
@@ -39,7 +55,7 @@ static int count_char_in_word(char const *str, int i)
 {
     int nb = 0;
 
-    while (my_char_isalpha(str[i]) || my_char_isnum(str[i])){
+    while (my_char_isalpha69(str[i]) || my_char_isnum69(str[i])){
         nb++;
         i++;
     }
@@ -67,7 +83,7 @@ char **my_str_to_word_array2(char const *str, char **tab)
     int i = 0;
 
     while (str[i] != '\0'){
-        if ((my_char_isalpha(str[i]) || my_char_isnum(str[i]))){
+        if ((my_char_isalpha69(str[i]) || my_char_isnum69(str[i]))){
             tab[tab_i][tab_j] = str[i];
             tab_j++;
         } else {
@@ -83,7 +99,7 @@ char **my_str_to_word_array2(char const *str, char **tab)
 char **my_str_to_word_array(char const *str)
 {
     char **tab;
-    
+
     if (count_word(str) == 0){
         tab = malloc(sizeof(char *));
         tab[0] = NULL;
