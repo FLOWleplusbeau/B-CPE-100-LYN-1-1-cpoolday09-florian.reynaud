@@ -4,13 +4,22 @@
 ** File description:
 ** my_strdup
 */
-#include "include/my.h"
 #include <stdlib.h>
+
+static int my_strlen89(char const *str)
+{
+    int i = 0;
+
+    while (str[i] != '\0') {
+        i++;
+    }
+    return (i);
+}
 
 char *my_strdup(char const *src)
 {
     char *dest;
-    int len = my_strlen(src);
+    int len = my_strlen89(src);
     int i = 0;
 
     dest = malloc(len + 1);
