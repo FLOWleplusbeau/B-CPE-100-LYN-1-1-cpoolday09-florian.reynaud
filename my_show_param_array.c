@@ -14,8 +14,6 @@ int my_show_param_array(struct info_param const *par)
         my_putchar('\n');
         my_putstr(par[i].str);
         my_putchar('\n');
-        my_putstr(par[i].copy);
-        my_putchar('\n');
         my_show_word_array(par[i].word_array);
     }
 }
