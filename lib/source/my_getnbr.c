@@ -8,7 +8,7 @@
 #include <stdio.h>
 #include <limits.h>
 
-int nbr_detector(char c)
+static int nbr_detector(char c)
 {
     if (c >= '0' && c <= '9') {
         return (1);
@@ -16,7 +16,7 @@ int nbr_detector(char c)
     return (0);
 }
 
-int operator_detector(char c)
+static int operator_detector(char c)
 {
     if (c == '-' || c == '+'){
         return (1);
@@ -24,7 +24,7 @@ int operator_detector(char c)
     return (0);
 }
 
-int check_exceed_max_value(int *n, int neg_multiplier)
+static int check_exceed_max_value(int *n, int neg_multiplier)
 {
     if (*n > 0 && neg_multiplier < 0) {
         return (0);
@@ -35,7 +35,7 @@ int check_exceed_max_value(int *n, int neg_multiplier)
     }
 }
 
-void test_neg(int i, char const *str, int *neg_multiplier)
+static void test_neg(int i, char const *str, int *neg_multiplier)
 {
     if (str[i] == '-'){
         *neg_multiplier *= -1;

@@ -46,7 +46,7 @@ static int is_word_charachter(char c)
     return (0);
 }
 
-char transform_upcase(char c)
+static char transform_upcase(char c)
 {
     if (c >= 'a' && c <= 'z'){
         return (c - 32);
@@ -54,7 +54,7 @@ char transform_upcase(char c)
     return (c);
 }
 
-char transform_lowcase(char c)
+static char transform_lowcase(char c)
 {
     if (c >= 'A' && c <= 'Z'){
         return (c + 32);

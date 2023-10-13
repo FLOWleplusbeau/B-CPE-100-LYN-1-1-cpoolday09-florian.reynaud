@@ -5,7 +5,7 @@
 ** my_revstr
 */
 
-int my_strlen2(char const *str)
+static int my_strlen2(char const *str)
 {
     int i = 0;
 
@@ -15,7 +15,7 @@ int my_strlen2(char const *str)
     return (i);
 }
 
-void my_swap2(char *a, char *b)
+static void my_swap2(char *a, char *b)
 {
     char c;
 

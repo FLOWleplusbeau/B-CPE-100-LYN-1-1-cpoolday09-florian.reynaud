@@ -5,7 +5,7 @@
 ** my_strstr
 */
 
-int test_same_str(char *str, int i, char const *to_find)
+static int test_same_str(char *str, int i, char const *to_find)
 {
     int j = 0;
 

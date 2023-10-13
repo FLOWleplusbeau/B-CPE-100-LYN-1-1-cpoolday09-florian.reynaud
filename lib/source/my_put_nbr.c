@@ -6,7 +6,7 @@
 */
 #include <unistd.h>
 
-void print_number(char c)
+static void print_number(char c)
 {
     write(1, &c, 1);
 }

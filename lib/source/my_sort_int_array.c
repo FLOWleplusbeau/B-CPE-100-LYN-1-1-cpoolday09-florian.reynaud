@@ -6,7 +6,7 @@
 */
 #include <unistd.h>
 
-void my_swap3(int *a, int *b)
+static void my_swap3(int *a, int *b)
 {
     int c;
 
@@ -15,7 +15,7 @@ void my_swap3(int *a, int *b)
     *b = c;
 }
 
-void sort_step(int *array, int size)
+static void sort_step(int *array, int size)
 {
     for (int j = 0; j < size - 1; j++){
         if (array[j] > array[j + 1]){

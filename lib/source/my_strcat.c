@@ -5,7 +5,7 @@
 ** my_strcat
 */
 
-int my_strlen7(char const *str)
+static int my_strlen7(char const *str)
 {
     int i = 0;
 

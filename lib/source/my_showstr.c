@@ -6,7 +6,7 @@
 */
 #include <unistd.h>
 
-int my_strlen6(char const *str)
+static int my_strlen6(char const *str)
 {
     int i = 0;
 
@@ -16,7 +16,7 @@ int my_strlen6(char const *str)
     return (i);
 }
 
-int my_putnbr_base2(int nbr, char const *base, int nb_print)
+static int my_putnbr_base2(int nbr, char const *base, int nb_print)
 {
     int base_len = my_strlen6(base);
     int unit;
@@ -35,7 +35,7 @@ int my_putnbr_base2(int nbr, char const *base, int nb_print)
     return (0);
 }
 
-int char_isprintable2(char c)
+static int char_isprintable2(char c)
 {
     if ((c >= 32 && c <= 126)){
         return (1);

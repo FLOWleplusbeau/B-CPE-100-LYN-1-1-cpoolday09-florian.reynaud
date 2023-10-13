@@ -5,7 +5,7 @@
 ** my_str_isupper
 */
 
-int char_isupper(char c)
+static int char_isupper(char c)
 {
     if (c >= 'A' && c <= 'Z'){
         return (1);

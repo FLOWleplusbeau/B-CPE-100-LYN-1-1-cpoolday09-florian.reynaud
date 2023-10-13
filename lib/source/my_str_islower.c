@@ -5,7 +5,7 @@
 ** my_str_islower
 */
 
-int char_islower(char c)
+static int char_islower(char c)
 {
     if (c >= 'a' && c <= 'z'){
         return (1);

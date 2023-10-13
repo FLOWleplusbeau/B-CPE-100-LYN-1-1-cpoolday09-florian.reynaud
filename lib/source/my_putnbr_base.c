@@ -7,7 +7,7 @@
 #include <unistd.h>
 #include <stdio.h>
 
-int my_strlen12(char const *str)
+static int my_strlen12(char const *str)
 {
     int i = 0;
 

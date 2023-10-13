@@ -5,7 +5,7 @@
 ** my_strncmp
 */
 
-int test_endstr(char const *s1, char const *s2, int i)
+static int test_endstr(char const *s1, char const *s2, int i)
 {
     if (s1[i] == '\0' && s2[i] != '\0'){
         return (1);

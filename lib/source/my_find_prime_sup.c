@@ -5,7 +5,7 @@
 ** my_find_prime_sup
 */
 
-int my_is_prime2(int nb)
+static int my_is_prime2(int nb)
 {
     int divider;
     int is_prime = 1;

@@ -6,7 +6,7 @@
 */
 #include <stdio.h>
 
-int size1(char const *str)
+static int size1(char const *str)
 {
     int i = 0;
 
